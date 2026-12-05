@@ -1,0 +1,6 @@
+node_modules/
+*.log
+report.*
+.vscode/
+.idea/
+.DS_Store

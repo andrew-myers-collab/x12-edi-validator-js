@@ -1,0 +1,27 @@
+ENV001  error    ISA header is missing or is not the fixed 106-character length.
+ENV002  error    ISA13 interchange control number does not match IEA02.
+ENV003  error    IEA01 does not equal the number of functional groups.
+ENV004  error    GS06 group control number does not match GE02.
+ENV005  error    GE01 does not equal the number of transaction sets in the group.
+ENV006  error    ST02 transaction set control number does not match SE02.
+ENV007  error    SE01 does not equal the number of segments from ST to SE.
+ENV008  error    Envelope structure is broken: a trailer is missing or a segment is outside its envelope.
+ENV009  error    The same ISA13 interchange control number is used by more than one interchange.
+SEG001  error    A mandatory element is empty.
+SEG002  error    A segment has fewer elements than its minimum (truncated or malformed).
+SEG003  error    A numeric element does not hold a number.
+TXN001  error    A mandatory segment is missing from the transaction set.
+TXN002  off      The transaction set type is not supported; only envelope checks apply.
+DUP001  warning  The same order, report, or adjustment number is sent in more than one transaction set.
+QTY001  error    The sum of the line quantities does not equal the total quantity.
+QTY002  error    945 W12: quantity ordered minus quantity shipped does not equal the quantity difference.
+QTY003  error    846 CTT01 does not equal the number of LIN line items.
+QTY004  error    856 CTT01 does not equal the number of HL segments.
+QTY005  error    856 SN102 or 944 W0701 quantity is zero or negative.
+HL001  error    856 HL01 is not in sequence from 1, or HL02 names a parent HL that does not come before it.
+COD001  error    A coded element holds a value that is not in its code list.
+DAT001  error    A date element is not a real calendar date, or a time element is not HHMM or HHMMSS.
+LEN001  warning  An element is shorter or longer than its length limits.
+ORD001  error    A segment is out of order in its transaction set.
+HL002  error    856 HL03 levels do not follow the order S, O, P, I down the parent chain.
+QTY006  warning  947 W19 quantity is zero, or its sign conflicts with the adjustment reason.

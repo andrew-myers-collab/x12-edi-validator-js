@@ -1,0 +1,33 @@
+samples/bad/846_bad.edi: seg 4 BIA: ERROR SEG001: BIA03 is mandatory but empty
+samples/bad/846_bad.edi: seg 9 CTT: ERROR QTY003: CTT01 says 3 line items; counted 2 LIN
+samples/bad/846_bad.edi: seg 10 SE: ERROR ENV006: ST02 '0001' does not match SE02 '0002'
+samples/bad/856_bad.edi: seg 13 HL: ERROR HL001: HL01 is '5'; expected 4
+samples/bad/856_bad.edi: seg 16 CTT: ERROR QTY004: CTT01 says 3 HL segments; counted 4
+samples/bad/856_bad.edi: seg 16 CTT: ERROR QTY001: CTT02 hash total 16 does not equal sum of SN102 15
+samples/bad/856_levels_bad.edi: seg 10 HL: ERROR HL002: HL03 level 'I' is not allowed under level 'S'; order is S, O, P, I
+samples/bad/940_bad.edi: seg 13 W76: ERROR QTY001: W7601 total 20 does not equal sum of W0101 lines 15
+samples/bad/940_bad.edi: seg 14 SE: ERROR ENV007: SE01 says 99 segments; counted 12
+samples/bad/940_bad.edi: seg 16 IEA: ERROR ENV002: ISA13 '000000201' does not match IEA02 '000000999'
+samples/bad/940_codes_bad.edi: seg 4 W05: WARNING LEN001: W0502 value 'DEMO-2006-EXTRA-LONG-VALUE' has length 26; the limit is 1 to 22
+samples/bad/940_codes_bad.edi: seg 8 G62: ERROR DAT001: G6202 value '20260230' is not a valid date (CCYYMMDD)
+samples/bad/940_codes_bad.edi: seg 10 W01: ERROR COD001: W0102 value 'XX' is not in code list UOM
+samples/bad/940_no_isa.edi: file: ERROR ENV001: file does not start with an ISA header
+samples/bad/940_no_isa.edi: seg 1 GS: ERROR ENV008: GS is outside an ISA envelope
+samples/bad/940_no_isa.edi: seg 15 IEA: ERROR ENV008: IEA has no matching ISA
+samples/bad/944_bad.edi: seg 6 W07: WARNING QTY005: W0701 quantity is 0
+samples/bad/944_bad.edi: seg 9 W14: ERROR QTY001: W1401 total 30 does not equal sum of W0701 lines 6
+samples/bad/944_order_bad.edi: seg 8 N1: ERROR ORD001: N1 must come before W07 (segment 7) in a 944 transaction set
+samples/bad/945_bad.edi: seg 9 W12: ERROR SEG002: W12 has 3 elements; it needs at least 8
+samples/bad/945_bad.edi: seg 12 W12: ERROR QTY002: ordered 5 - shipped 4 = 1, but W1204 is 3
+samples/bad/945_bad.edi: seg 13 W03: ERROR QTY001: W0301 total 20 does not equal sum of W1203 lines 14
+samples/bad/945_bad.edi: seg 15 GE: ERROR ENV005: GE01 says 2 transaction sets; counted 1
+samples/bad/945_resend.edi: seg 1 ISA: ERROR ENV009: ISA13 000000202 was already used in samples/bad/945_bad.edi segment 1
+samples/bad/945_resend.edi: seg 4 W06: ERROR DUP001: 945 document DEMO-2002 was already sent in samples/bad/945_bad.edi segment 4
+samples/bad/947_bad.edi: seg 3 ST: ERROR TXN001: 947 0001 has no W15 segment
+samples/bad/947_bad.edi: seg 5 W19: ERROR SEG003: W1902 value '2O' is not a number
+samples/bad/947_bad.edi: seg 9 GE: ERROR ENV004: GS06 '204' does not match GE02 '999'
+samples/bad/947_bad.edi: seg 10 IEA: ERROR ENV003: IEA01 says 2 groups; counted 1
+samples/bad/947_qty_bad.edi: seg 6 W19: WARNING QTY006: W1902 quantity 3 conflicts with reason DM; it needs a negative quantity
+samples/bad/947_qty_bad.edi: seg 8 W19: WARNING QTY006: W1902 adjustment quantity is 0 (reason FD)
+samples/bad/997_unsupported.edi: seg 3 ST: WARNING TXN002: transaction set '997' is not supported
+19 file(s), 27 error(s), 5 warning(s)

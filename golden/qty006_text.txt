@@ -1,0 +1,3 @@
+samples/bad/947_qty_bad.edi: seg 6 W19: WARNING QTY006: W1902 quantity 3 conflicts with reason DM; it needs a negative quantity
+samples/bad/947_qty_bad.edi: seg 8 W19: WARNING QTY006: W1902 adjustment quantity is 0 (reason FD)
+1 file(s), 0 error(s), 2 warning(s)

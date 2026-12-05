@@ -1,0 +1,36 @@
+{
+  "files": [
+    "samples/bad/940_codes_bad.edi"
+  ],
+  "summary": {
+    "files": 1,
+    "errors": 2,
+    "warnings": 1
+  },
+  "findings": [
+    {
+      "rule": "LEN001",
+      "severity": "warning",
+      "file": "samples/bad/940_codes_bad.edi",
+      "segment": 4,
+      "segment_id": "W05",
+      "message": "W0502 value 'DEMO-2006-EXTRA-LONG-VALUE' has length 26; the limit is 1 to 22"
+    },
+    {
+      "rule": "DAT001",
+      "severity": "error",
+      "file": "samples/bad/940_codes_bad.edi",
+      "segment": 8,
+      "segment_id": "G62",
+      "message": "G6202 value '20260230' is not a valid date (CCYYMMDD)"
+    },
+    {
+      "rule": "COD001",
+      "severity": "error",
+      "file": "samples/bad/940_codes_bad.edi",
+      "segment": 10,
+      "segment_id": "W01",
+      "message": "W0102 value 'XX' is not in code list UOM"
+    }
+  ]
+}

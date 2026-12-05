@@ -1,0 +1,6 @@
+samples/bad/940_codes_bad.edi: seg 4 W05: WARNING LEN001: W0502 value 'DEMO-2006-EXTRA-LONG-VALUE' has length 26; the limit is 1 to 22
+samples/bad/940_codes_bad.edi: seg 8 G62: ERROR DAT001: G6202 value '20260230' is not a valid date (CCYYMMDD)
+samples/bad/940_codes_bad.edi: seg 10 W01: ERROR COD001: W0102 value 'XX' is not in code list UOM
+samples/bad/856_levels_bad.edi: seg 10 HL: ERROR HL002: HL03 level 'I' is not allowed under level 'S'; order is S, O, P, I
+samples/bad/944_order_bad.edi: seg 8 N1: ERROR ORD001: N1 must come before W07 (segment 7) in a 944 transaction set
+3 file(s), 4 error(s), 1 warning(s)

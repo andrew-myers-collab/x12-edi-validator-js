@@ -1,0 +1,45 @@
+{
+  "files": [
+    "samples/bad/940_no_isa.edi",
+    "samples/bad/997_unsupported.edi"
+  ],
+  "summary": {
+    "files": 2,
+    "errors": 3,
+    "warnings": 1
+  },
+  "findings": [
+    {
+      "rule": "ENV001",
+      "severity": "error",
+      "file": "samples/bad/940_no_isa.edi",
+      "segment": 0,
+      "segment_id": "",
+      "message": "file does not start with an ISA header"
+    },
+    {
+      "rule": "ENV008",
+      "severity": "error",
+      "file": "samples/bad/940_no_isa.edi",
+      "segment": 1,
+      "segment_id": "GS",
+      "message": "GS is outside an ISA envelope"
+    },
+    {
+      "rule": "ENV008",
+      "severity": "error",
+      "file": "samples/bad/940_no_isa.edi",
+      "segment": 15,
+      "segment_id": "IEA",
+      "message": "IEA has no matching ISA"
+    },
+    {
+      "rule": "TXN002",
+      "severity": "warning",
+      "file": "samples/bad/997_unsupported.edi",
+      "segment": 3,
+      "segment_id": "ST",
+      "message": "transaction set '997' is not supported"
+    }
+  ]
+}

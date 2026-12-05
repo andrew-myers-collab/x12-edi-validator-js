@@ -1,0 +1,141 @@
+[
+  {
+    "name": "clean_json",
+    "args": [
+      "--format",
+      "json",
+      "samples/good"
+    ],
+    "exit": 0,
+    "file": "clean_json.json"
+  },
+  {
+    "name": "clean_text",
+    "args": [
+      "samples/good"
+    ],
+    "exit": 0,
+    "file": "clean_text.txt"
+  },
+  {
+    "name": "defects_945_json",
+    "args": [
+      "--format",
+      "json",
+      "samples/bad/945_bad.edi",
+      "samples/bad/945_resend.edi"
+    ],
+    "exit": 1,
+    "file": "defects_945_json.json"
+  },
+  {
+    "name": "defects_945_text",
+    "args": [
+      "samples/bad/945_bad.edi",
+      "samples/bad/945_resend.edi"
+    ],
+    "exit": 1,
+    "file": "defects_945_text.txt"
+  },
+  {
+    "name": "all_samples_json",
+    "args": [
+      "--format",
+      "json",
+      "samples"
+    ],
+    "exit": 1,
+    "file": "all_samples_json.json"
+  },
+  {
+    "name": "all_samples_text",
+    "args": [
+      "samples"
+    ],
+    "exit": 1,
+    "file": "all_samples_text.txt"
+  },
+  {
+    "name": "edge_no_isa_json",
+    "args": [
+      "--format",
+      "json",
+      "samples/bad/940_no_isa.edi",
+      "samples/bad/997_unsupported.edi"
+    ],
+    "exit": 1,
+    "file": "edge_no_isa_json.json"
+  },
+  {
+    "name": "rules_config_text",
+    "args": [
+      "--rules-config",
+      "examples/rules.json",
+      "samples/bad/944_bad.edi",
+      "samples/bad/997_unsupported.edi"
+    ],
+    "exit": 1,
+    "file": "rules_config_text.txt"
+  },
+  {
+    "name": "codes_config_json",
+    "args": [
+      "--format",
+      "json",
+      "--codes-config",
+      "examples/codes.json",
+      "samples/bad/940_codes_bad.edi"
+    ],
+    "exit": 1,
+    "file": "codes_config_json.json"
+  },
+  {
+    "name": "codes_dates_levels_text",
+    "args": [
+      "samples/bad/940_codes_bad.edi",
+      "samples/bad/856_levels_bad.edi",
+      "samples/bad/944_order_bad.edi"
+    ],
+    "exit": 1,
+    "file": "codes_dates_levels_text.txt"
+  },
+  {
+    "name": "options_json",
+    "args": [
+      "--format",
+      "json",
+      "--rules-config",
+      "examples/options.json",
+      "samples/bad/945_bad.edi",
+      "samples/bad/856_bad.edi"
+    ],
+    "exit": 1,
+    "file": "options_json.json"
+  },
+  {
+    "name": "qty006_text",
+    "args": [
+      "samples/bad/947_qty_bad.edi"
+    ],
+    "exit": 0,
+    "file": "qty006_text.txt"
+  },
+  {
+    "name": "list_rules",
+    "args": [
+      "--list-rules"
+    ],
+    "exit": 0,
+    "file": "list_rules.txt"
+  },
+  {
+    "name": "list_rules_config",
+    "args": [
+      "--list-rules",
+      "--rules-config",
+      "examples/rules.json"
+    ],
+    "exit": 0,
+    "file": "list_rules_config.txt"
+  }
+]

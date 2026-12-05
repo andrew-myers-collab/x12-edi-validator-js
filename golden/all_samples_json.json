@@ -1,0 +1,286 @@
+{
+  "files": [
+    "samples/bad/846_bad.edi",
+    "samples/bad/856_bad.edi",
+    "samples/bad/856_levels_bad.edi",
+    "samples/bad/940_bad.edi",
+    "samples/bad/940_codes_bad.edi",
+    "samples/bad/940_no_isa.edi",
+    "samples/bad/944_bad.edi",
+    "samples/bad/944_order_bad.edi",
+    "samples/bad/945_bad.edi",
+    "samples/bad/945_resend.edi",
+    "samples/bad/947_bad.edi",
+    "samples/bad/947_qty_bad.edi",
+    "samples/bad/997_unsupported.edi",
+    "samples/good/846_good.edi",
+    "samples/good/856_good.edi",
+    "samples/good/940_good.edi",
+    "samples/good/944_good.edi",
+    "samples/good/945_good.edi",
+    "samples/good/947_good.edi"
+  ],
+  "summary": {
+    "files": 19,
+    "errors": 27,
+    "warnings": 5
+  },
+  "findings": [
+    {
+      "rule": "SEG001",
+      "severity": "error",
+      "file": "samples/bad/846_bad.edi",
+      "segment": 4,
+      "segment_id": "BIA",
+      "message": "BIA03 is mandatory but empty"
+    },
+    {
+      "rule": "QTY003",
+      "severity": "error",
+      "file": "samples/bad/846_bad.edi",
+      "segment": 9,
+      "segment_id": "CTT",
+      "message": "CTT01 says 3 line items; counted 2 LIN"
+    },
+    {
+      "rule": "ENV006",
+      "severity": "error",
+      "file": "samples/bad/846_bad.edi",
+      "segment": 10,
+      "segment_id": "SE",
+      "message": "ST02 '0001' does not match SE02 '0002'"
+    },
+    {
+      "rule": "HL001",
+      "severity": "error",
+      "file": "samples/bad/856_bad.edi",
+      "segment": 13,
+      "segment_id": "HL",
+      "message": "HL01 is '5'; expected 4"
+    },
+    {
+      "rule": "QTY004",
+      "severity": "error",
+      "file": "samples/bad/856_bad.edi",
+      "segment": 16,
+      "segment_id": "CTT",
+      "message": "CTT01 says 3 HL segments; counted 4"
+    },
+    {
+      "rule": "QTY001",
+      "severity": "error",
+      "file": "samples/bad/856_bad.edi",
+      "segment": 16,
+      "segment_id": "CTT",
+      "message": "CTT02 hash total 16 does not equal sum of SN102 15"
+    },
+    {
+      "rule": "HL002",
+      "severity": "error",
+      "file": "samples/bad/856_levels_bad.edi",
+      "segment": 10,
+      "segment_id": "HL",
+      "message": "HL03 level 'I' is not allowed under level 'S'; order is S, O, P, I"
+    },
+    {
+      "rule": "QTY001",
+      "severity": "error",
+      "file": "samples/bad/940_bad.edi",
+      "segment": 13,
+      "segment_id": "W76",
+      "message": "W7601 total 20 does not equal sum of W0101 lines 15"
+    },
+    {
+      "rule": "ENV007",
+      "severity": "error",
+      "file": "samples/bad/940_bad.edi",
+      "segment": 14,
+      "segment_id": "SE",
+      "message": "SE01 says 99 segments; counted 12"
+    },
+    {
+      "rule": "ENV002",
+      "severity": "error",
+      "file": "samples/bad/940_bad.edi",
+      "segment": 16,
+      "segment_id": "IEA",
+      "message": "ISA13 '000000201' does not match IEA02 '000000999'"
+    },
+    {
+      "rule": "LEN001",
+      "severity": "warning",
+      "file": "samples/bad/940_codes_bad.edi",
+      "segment": 4,
+      "segment_id": "W05",
+      "message": "W0502 value 'DEMO-2006-EXTRA-LONG-VALUE' has length 26; the limit is 1 to 22"
+    },
+    {
+      "rule": "DAT001",
+      "severity": "error",
+      "file": "samples/bad/940_codes_bad.edi",
+      "segment": 8,
+      "segment_id": "G62",
+      "message": "G6202 value '20260230' is not a valid date (CCYYMMDD)"
+    },
+    {
+      "rule": "COD001",
+      "severity": "error",
+      "file": "samples/bad/940_codes_bad.edi",
+      "segment": 10,
+      "segment_id": "W01",
+      "message": "W0102 value 'XX' is not in code list UOM"
+    },
+    {
+      "rule": "ENV001",
+      "severity": "error",
+      "file": "samples/bad/940_no_isa.edi",
+      "segment": 0,
+      "segment_id": "",
+      "message": "file does not start with an ISA header"
+    },
+    {
+      "rule": "ENV008",
+      "severity": "error",
+      "file": "samples/bad/940_no_isa.edi",
+      "segment": 1,
+      "segment_id": "GS",
+      "message": "GS is outside an ISA envelope"
+    },
+    {
+      "rule": "ENV008",
+      "severity": "error",
+      "file": "samples/bad/940_no_isa.edi",
+      "segment": 15,
+      "segment_id": "IEA",
+      "message": "IEA has no matching ISA"
+    },
+    {
+      "rule": "QTY005",
+      "severity": "warning",
+      "file": "samples/bad/944_bad.edi",
+      "segment": 6,
+      "segment_id": "W07",
+      "message": "W0701 quantity is 0"
+    },
+    {
+      "rule": "QTY001",
+      "severity": "error",
+      "file": "samples/bad/944_bad.edi",
+      "segment": 9,
+      "segment_id": "W14",
+      "message": "W1401 total 30 does not equal sum of W0701 lines 6"
+    },
+    {
+      "rule": "ORD001",
+      "severity": "error",
+      "file": "samples/bad/944_order_bad.edi",
+      "segment": 8,
+      "segment_id": "N1",
+      "message": "N1 must come before W07 (segment 7) in a 944 transaction set"
+    },
+    {
+      "rule": "SEG002",
+      "severity": "error",
+      "file": "samples/bad/945_bad.edi",
+      "segment": 9,
+      "segment_id": "W12",
+      "message": "W12 has 3 elements; it needs at least 8"
+    },
+    {
+      "rule": "QTY002",
+      "severity": "error",
+      "file": "samples/bad/945_bad.edi",
+      "segment": 12,
+      "segment_id": "W12",
+      "message": "ordered 5 - shipped 4 = 1, but W1204 is 3"
+    },
+    {
+      "rule": "QTY001",
+      "severity": "error",
+      "file": "samples/bad/945_bad.edi",
+      "segment": 13,
+      "segment_id": "W03",
+      "message": "W0301 total 20 does not equal sum of W1203 lines 14"
+    },
+    {
+      "rule": "ENV005",
+      "severity": "error",
+      "file": "samples/bad/945_bad.edi",
+      "segment": 15,
+      "segment_id": "GE",
+      "message": "GE01 says 2 transaction sets; counted 1"
+    },
+    {
+      "rule": "ENV009",
+      "severity": "error",
+      "file": "samples/bad/945_resend.edi",
+      "segment": 1,
+      "segment_id": "ISA",
+      "message": "ISA13 000000202 was already used in samples/bad/945_bad.edi segment 1"
+    },
+    {
+      "rule": "DUP001",
+      "severity": "error",
+      "file": "samples/bad/945_resend.edi",
+      "segment": 4,
+      "segment_id": "W06",
+      "message": "945 document DEMO-2002 was already sent in samples/bad/945_bad.edi segment 4"
+    },
+    {
+      "rule": "TXN001",
+      "severity": "error",
+      "file": "samples/bad/947_bad.edi",
+      "segment": 3,
+      "segment_id": "ST",
+      "message": "947 0001 has no W15 segment"
+    },
+    {
+      "rule": "SEG003",
+      "severity": "error",
+      "file": "samples/bad/947_bad.edi",
+      "segment": 5,
+      "segment_id": "W19",
+      "message": "W1902 value '2O' is not a number"
+    },
+    {
+      "rule": "ENV004",
+      "severity": "error",
+      "file": "samples/bad/947_bad.edi",
+      "segment": 9,
+      "segment_id": "GE",
+      "message": "GS06 '204' does not match GE02 '999'"
+    },
+    {
+      "rule": "ENV003",
+      "severity": "error",
+      "file": "samples/bad/947_bad.edi",
+      "segment": 10,
+      "segment_id": "IEA",
+      "message": "IEA01 says 2 groups; counted 1"
+    },
+    {
+      "rule": "QTY006",
+      "severity": "warning",
+      "file": "samples/bad/947_qty_bad.edi",
+      "segment": 6,
+      "segment_id": "W19",
+      "message": "W1902 quantity 3 conflicts with reason DM; it needs a negative quantity"
+    },
+    {
+      "rule": "QTY006",
+      "severity": "warning",
+      "file": "samples/bad/947_qty_bad.edi",
+      "segment": 8,
+      "segment_id": "W19",
+      "message": "W1902 adjustment quantity is 0 (reason FD)"
+    },
+    {
+      "rule": "TXN002",
+      "severity": "warning",
+      "file": "samples/bad/997_unsupported.edi",
+      "segment": 3,
+      "segment_id": "ST",
+      "message": "transaction set '997' is not supported"
+    }
+  ]
+}

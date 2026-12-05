@@ -1,0 +1,69 @@
+{
+  "files": [
+    "samples/bad/945_bad.edi",
+    "samples/bad/856_bad.edi"
+  ],
+  "summary": {
+    "files": 2,
+    "errors": 7,
+    "warnings": 0
+  },
+  "findings": [
+    {
+      "rule": "SEG002",
+      "severity": "error",
+      "file": "samples/bad/945_bad.edi",
+      "segment": 9,
+      "segment_id": "W12",
+      "message": "W12 has 3 elements; it needs at least 8"
+    },
+    {
+      "rule": "QTY002",
+      "severity": "error",
+      "file": "samples/bad/945_bad.edi",
+      "segment": 12,
+      "segment_id": "W12",
+      "message": "abs(ordered 5 - shipped 4) = 1, but W1204 is 3"
+    },
+    {
+      "rule": "QTY001",
+      "severity": "error",
+      "file": "samples/bad/945_bad.edi",
+      "segment": 13,
+      "segment_id": "W03",
+      "message": "W0301 total 20 does not equal sum of W1203 lines 14"
+    },
+    {
+      "rule": "ENV005",
+      "severity": "error",
+      "file": "samples/bad/945_bad.edi",
+      "segment": 15,
+      "segment_id": "GE",
+      "message": "GE01 says 2 transaction sets; counted 1"
+    },
+    {
+      "rule": "HL001",
+      "severity": "error",
+      "file": "samples/bad/856_bad.edi",
+      "segment": 13,
+      "segment_id": "HL",
+      "message": "HL01 is '5'; expected 4"
+    },
+    {
+      "rule": "QTY004",
+      "severity": "error",
+      "file": "samples/bad/856_bad.edi",
+      "segment": 16,
+      "segment_id": "CTT",
+      "message": "CTT01 says 3 item-level HL segments; counted 2"
+    },
+    {
+      "rule": "QTY001",
+      "severity": "error",
+      "file": "samples/bad/856_bad.edi",
+      "segment": 16,
+      "segment_id": "CTT",
+      "message": "CTT02 hash total 16 does not equal sum of SN102 15"
+    }
+  ]
+}

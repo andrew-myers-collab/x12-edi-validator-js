@@ -1,0 +1,16 @@
+{
+  "files": [
+    "samples/good/846_good.edi",
+    "samples/good/856_good.edi",
+    "samples/good/940_good.edi",
+    "samples/good/944_good.edi",
+    "samples/good/945_good.edi",
+    "samples/good/947_good.edi"
+  ],
+  "summary": {
+    "files": 6,
+    "errors": 0,
+    "warnings": 0
+  },
+  "findings": []
+}
