@@ -1,5 +1,7 @@
 # x12-edi-validator-js
 
+[![ci](https://github.com/andrew-myers-collab/x12-edi-validator-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/x12-edi-validator-js/actions/workflows/ci.yml)
+
 Warehouse EDI files (X12 940 shipping orders, 945 shipping advices, 846 inventory reports, 947 inventory adjustments, 856 ship notices, 944 receipt advices) often fail at the trading partner for small reasons: a control number that does not match its trailer, an SE segment count that is off by one, a truncated W12 line, an order sent twice, or line quantities that do not add up to the total. `x12val` reads X12 files, applies a fixed set of numbered rules, and reports each problem with its file, segment position, and rule ID, as text or JSON. It exits nonzero when it finds an error, so it can gate a pipeline. This is a JavaScript (Node, no dependencies) port of the Python project `x12-edi-validator`, with the same rules, messages, and results on the same synthetic data.
 
 ## Quick start (30 seconds)
